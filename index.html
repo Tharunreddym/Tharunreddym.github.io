@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tharun R. Mopuru, software engineer</title>
+<meta name="description" content="Software engineer working with Java, Python and React. Scroll and watch me type the code behind five projects. Previously at Myntra and Hexaware.">
+<meta property="og:title" content="Tharun R. Mopuru, software engineer">
+<meta property="og:description" content="Scroll and watch me type the code behind five projects.">
+<meta property="og:url" content="https://tharunreddym.github.io/">
+<meta property="og:image" content="https://tharunreddym.github.io/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/head.webp" type="image/webp">
+<link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#jobs">Skip the animation</a>
+<header>
+  <a href="#top" class="mark">Tharun R. Mopuru</a>
+  <nav aria-label="Main"><a href="#work">Projects</a><a href="#jobs">Experience</a><a href="#skills">Skills</a><a href="#path">Education</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="top" class="night">
+  <span id="work" class="anchor"></span>
+  <div class="pin">
+    <div class="words">
+      <article class="on">
+        <h1>Tharun R.<br>Mopuru</h1>
+        <p class="big">Software engineer. I build backends in Java and Python, and the React screens on top.</p>
+        <p>I worked at Myntra and Hexaware before my master’s in Cincinnati.</p>
+        <p class="hint">Scroll, and I start typing.</p>
+      </article>
+      <article>
+        <h2>TestPilot</h2>
+        <p>Runs API and browser tests, keeps the evidence and blocks bad releases. Its first run on a real app found three bugs.</p>
+        <p class="stack">React, FastAPI, PostgreSQL, Selenium</p>
+        <p class="links"><a href="https://tharunreddym.github.io/testpilot/">Open the live site</a><a href="https://github.com/Tharunreddym/testpilot">Code</a></p>
+      </article>
+      <article>
+        <h2>Shortn</h2>
+        <p>A URL shortener. Redis answers repeat visits, PostgreSQL keeps the links, and Kafka counts each click without slowing the redirect.</p>
+        <p class="stack">Java, Spring Boot, Redis, Kafka, React</p>
+        <p class="links"><a href="https://github.com/Tharunreddym/urlshortener">Code</a></p>
+      </article>
+      <article>
+        <h2>Collab Editor</h2>
+        <p>Several people edit one file at the same time. An operational transform engine moves each edit so it lands in the right place.</p>
+        <p class="stack">Node.js, WebSockets, Redis, JWT, Docker</p>
+        <p class="links"><a href="https://github.com/Tharunreddym/collab-editor">Code</a></p>
+      </article>
+      <article>
+        <h2>Chat with Docs</h2>
+        <p>Upload PDF or Word files and ask a question. It finds the closest passages, streams the answer and cites the page.</p>
+        <p class="stack">Python, FastAPI, Next.js, TypeScript</p>
+        <p class="links"><a href="https://github.com/Tharunreddym/chat-with-docs">Code</a></p>
+      </article>
+      <article>
+        <h2>Fraud Detection</h2>
+        <p>I compared 20 model and sampling combinations on 284,807 card transactions. The best one caught 87 of the 98 frauds in the test set.</p>
+        <p class="stack">Python, LightGBM, XGBoost, SHAP</p>
+        <p class="links"><a href="https://github.com/Tharunreddym/credit-card-fraud-detection">Code</a></p>
+      </article>
+    </div>
+    <div class="panel" role="img" aria-label="Anime drawing of Tharun typing at his desk at night">
+      <div class="scene" aria-hidden="true">
+        <img src="img/desk.webp" width="1331" height="1182" alt="">
+        <div class="screen" id="screen1"><div class="tab"></div><pre></pre></div>
+        <div class="screen" id="screen2"></div>
+        <img class="front" src="img/front.webp" width="720" height="610" alt="">
+        <i class="blink"></i><i class="hands"></i><i class="lamp"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="jobs">
+  <h2>Where I worked</h2>
+  <article>
+    <div><h3>Myntra</h3><p>Software Engineer<br>Bengaluru, India<br>Mar 2023 to Jun 2024</p></div>
+    <ul>
+      <li>I built and maintained Java Spring Boot services for order management: creating, confirming, tracking and partly cancelling orders.</li>
+      <li>I cut the p95 latency of the order history API from 320 ms to 110 ms with composite MySQL indexes.</li>
+      <li>I cached order details and status in Redis, which took about 65% of order status reads off MySQL.</li>
+      <li>I wrote Kafka producers and consumers for order events, with retries and idempotency, at more than 50K events per minute in peak traffic.</li>
+    </ul>
+  </article>
+  <article>
+    <div><h3>Hexaware</h3><p>Software Engineer<br>India<br>May 2022 to Jan 2023</p></div>
+    <ul>
+      <li>I built Spring Boot REST APIs and business rule checks for finance, operations and customer management.</li>
+      <li>I made React pages for customer onboarding, tables and dashboards, with search, filters, paging and form checks.</li>
+      <li>I connected the services to Oracle and SQL Server, and tested them with JUnit, Mockito and Postman.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="skills">
+  <div class="think"><img src="img/tools.webp" width="1200" height="800" alt="Tharun at his laptop, thinking, with code on the monitor behind him"></div>
+  <div>
+    <h2>I use these tools</h2>
+    <dl>
+      <div><dt>Backend</dt><dd>Java, Spring Boot, Hibernate, Python, FastAPI, Node.js, REST APIs, WebSockets</dd></div>
+      <div><dt>Data</dt><dd>PostgreSQL, MySQL, Oracle, SQL Server, Redis, Kafka</dd></div>
+      <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, HTML, CSS</dd></div>
+      <div><dt>Machine learning</dt><dd>scikit-learn, XGBoost, LightGBM, SHAP</dd></div>
+      <div><dt>Testing and delivery</dt><dd>JUnit, Mockito, Pytest, Selenium, Docker, GitHub Actions, Git, Linux</dd></div>
+    </dl>
+    <p>I used them in the projects and jobs above. I also write C and C++.</p>
+  </div>
+</section>
+
+<section id="path">
+  <div class="pin">
+    <canvas aria-hidden="true"></canvas>
+    <h2>How I got here</h2>
+    <ol>
+      <li><b>2019</b><strong>Annamacharya University, India</strong><span>I start a bachelor’s in computer science.</span></li>
+      <li><b>2022</b><strong>Hexaware</strong><span>My first software engineer job. Spring Boot APIs and React pages.</span></li>
+      <li><b>2023</b><strong>Myntra</strong><span>I join the order management team. Java, Redis and Kafka.</span></li>
+      <li><b>2023</b><strong>Bachelor’s degree</strong><span>Data structures, databases, Java, C and C++.</span></li>
+      <li><b>2024</b><strong>University of Cincinnati</strong><span>I move to the US for a master’s in computer engineering.</span></li>
+      <li><b>RevolutionUC</b><strong>Best Accuracy Award</strong><span>For a fraud detection project built on a language model.</span></li>
+      <li><b>2026</b><strong>Master of Engineering</strong><span>Algorithms, operating systems and networks. Also AWS Academy Cloud Foundations.</span></li>
+    </ol>
+    <canvas aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section id="contact">
+  <img src="img/bench.webp" width="1331" height="1182" loading="lazy" alt="Anime drawing of Tharun sitting on a bench outside a brick building">
+  <div>
+    <h2>Sit down,<br>let’s talk</h2>
+    <p>I’m looking for a software engineer role and I can move anywhere in the US.</p>
+    <a class="mail" href="mailto:tharunreddymopuru@gmail.com">Email me</a>
+    <p class="addr">tharunreddymopuru@gmail.com<br><a href="https://github.com/Tharunreddym">github.com/Tharunreddym</a></p>
+  </div>
+</section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
