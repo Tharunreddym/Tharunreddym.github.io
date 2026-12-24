@@ -42,34 +42,32 @@ public class Base62Encoder {
     return sb.reverse().toString();
   }
 }` },
-  { name: 'ot/engine.js', side: 'collab\n\nNode.js\nReact\nRedis\nJWT\nDocker', code: `function transformOp(a, b) {
-  if (a.type === 'insert'
-      && b.type === 'insert') {
-    if (b.pos <= a.pos)
-      return { ...a, pos: a.pos + b.chars.length };
-    return a;
-  }
+  { name: 'ot/text.js', side: 'collab\n\nNode.js\nReact\nPostgres\nRedis\nDocker', code: `// Makes two concurrent edits fit
+export function transform(a, b) {
+  const a2 = [], b2 = [];
+  const ra = reader(a), rb = reader(b);
+  for (;;) {
+    const sa = ra.step, sb = rb.step;
+    if (sa === undefined && sb === undefined)
+      return [a2, b2];
+    if (isInsert(sa)) {
+      push(a2, sa);
+      push(b2, sa.length);
+      ra.take(sa.length);
+    }` },
+  { name: 'services/search.py', side: 'chat docs\n\nPython\nFastAPI\nNext.js\nSQLite', code: `def fuse(word_ranking, meaning_ranking):
+    scores = {}
+    for ranking, weight in (
+        (word_ranking, WORD_WEIGHT),
+        (meaning_ranking, 1.0),
+    ):
+        for position, chunk_id in enumerate(ranking):
+            scores[chunk_id] = (
+                scores.get(chunk_id, 0)
+                + weight / (RANK_CONSTANT + position))
 
-  if (a.type === 'insert'
-      && b.type === 'delete') {
-    if (b.pos < a.pos)
-      return { ...a, pos: Math.max(
-        b.pos, a.pos - b.count) };
-  }` },
-  { name: 'document_service.py', side: 'chat docs\n\nPython\nFastAPI\nNext.js\nTF-IDF', code: `query_embedding = embed_text(query, vocab, idf)
-
-candidates = []
-for chunk in all_chunks:
-    score = cosine_similarity(
-        query_embedding, chunk["embedding"])
-    candidates.append((score, chunk))
-
-# Closest passages first
-candidates.sort(key=lambda x: x[0],
-                reverse=True)
-
-return [chunk for _, chunk
-        in candidates[:top_k]]` },
+    return sorted(scores,
+                  key=lambda i: (-scores[i], i))` },
   { name: 'imbalance.py', side: 'fraud\n\nPython\nLightGBM\nXGBoost\nSHAP', code: `samplers = {
     "SMOTE": SMOTE(random_state=42),
     "ADASYN": ADASYN(random_state=42),

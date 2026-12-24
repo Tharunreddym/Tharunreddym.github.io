@@ -1,4 +1,4 @@
-import { FILES, pieces, typed } from './code.js?v=3'
+import { FILES, pieces, typed } from './code.js?v=4'
 import { drawRunner, headReady } from './runner.js?v=3'
 import { drawWorld } from './world.js?v=3'
 
