@@ -38,7 +38,7 @@ nav a:hover{background:var(--lamp);color:var(--ink)}
 .links a{padding:4px 0}
 .links a:hover{color:var(--lamp)}
 .panel{position:relative;align-self:center;height:min(100%,72vw);overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,6% 100%)}
-.scene{position:absolute;left:0;top:0;width:1331px;height:1182px;transform-origin:0 0;will-change:transform}
+.scene{position:absolute;left:0;top:0;width:1331px;height:1182px;transform-origin:0 0}
 .scene>*{position:absolute;left:0;top:0;display:block}
 .screen{transform-origin:0 0;background:var(--screen);overflow:hidden;font-family:Code,monospace;color:#dfe5ff}
 #screen1{width:980px;height:760px}
@@ -49,9 +49,9 @@ pre{font:28px/42px Code,monospace;padding:22px 20px 22px 80px;letter-spacing:-.0
 pre i{font-style:normal}.k{color:#ff93a8}.s{color:#ffd479}.c{color:#8e9bcb}.n{color:#a7e08a}
 pre u{display:inline-block;width:14px;height:32px;background:var(--lamp);vertical-align:-6px}
 .scene .front{top:30px}
-.scene .hands{left:336px;top:830px;width:300px;height:180px;background:url(img/hands.webp) 0 0/2400px 180px;-webkit-mask:radial-gradient(closest-side,#000 82%,transparent);mask:radial-gradient(closest-side,#000 82%,transparent)}
-.scene .blink{left:700px;top:250px;width:220px;height:90px;background:url(img/blink.webp);opacity:0;-webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
-.scene .lamp{left:-60px;top:60px;width:560px;height:480px;background:radial-gradient(closest-side,rgba(255,192,97,.34),transparent);mix-blend-mode:screen}
+.scene .hands{left:336px;top:830px;width:300px;height:180px}
+.scene .blink{left:700px;top:250px;width:220px;height:90px}
+.scene .lamp{left:-60px;top:60px;width:560px;height:480px;background:radial-gradient(closest-side,rgba(255,192,97,.26),rgba(255,192,97,0))}
 
 /* jobs */
 #jobs{padding:clamp(90px,14vh,150px) clamp(20px,5vw,80px) 20px}
@@ -72,11 +72,11 @@ dt{font-weight:700;color:var(--lamp)}
 /* the run */
 #path{height:700vh;background:var(--dusk);color:var(--ink)}
 #path canvas{position:absolute;inset:0;width:100%;height:100%}
-#path canvas+h2~canvas{pointer-events:none}
+#path .runner{inset:auto;left:0;top:0;pointer-events:none}
 #path h2{position:absolute;left:clamp(20px,5vw,80px);top:92px;color:var(--paper);transition:color .4s}
 .day #path h2{color:var(--ink)}
 #path ol{list-style:none;padding:0}
-#path li{position:absolute;left:0;bottom:calc(54% + 22px);width:min(330px,72vw);background:#fff;border:4px solid var(--ink);padding:16px 20px 18px;line-height:1.4;will-change:transform}
+#path li{position:absolute;left:0;bottom:calc(54% + 22px);width:min(330px,72vw);background:#fff;border:4px solid var(--ink);padding:16px 20px 18px;line-height:1.4}
 #path li::after{content:"";position:absolute;left:44px;top:100%;width:10px;height:calc(38vh + 60px);background:var(--ink)}
 #path li b{font:400 30px/1.2 Dela,sans-serif;display:block;color:var(--brick)}
 #path li strong,#path li span{display:block}

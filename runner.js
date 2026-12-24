@@ -3,6 +3,8 @@ const INK = '#17131f', SUIT = '#2a2532', FOLD = '#4a4256', TROUSER = '#231f2b', 
 const load = (src) => Object.assign(new Image(), { src })
 const head = load('img/head.webp'), line = load('img/headline.webp')
 
+export const headReady = () => head.complete && line.complete
+
 const reach = (p, angle, len) => [p[0] + Math.sin(angle) * len, p[1] + Math.cos(angle) * len]
 
 /** x, y is the ground under him. `power` 0 stands, 1 runs flat out. Units are 1/100 of his height. */

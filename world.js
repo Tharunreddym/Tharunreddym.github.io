@@ -43,8 +43,8 @@ export function drawWorld(c, w, h, t, dist, speed) {
   c.fillStyle = css(mix([86, 74, 122], [232, 228, 234], t))
   for (let x = -(dist % 180); x < w; x += 180) c.fillRect(x, ground + (h - ground) * 0.52, 96, 7)
   // speed lines
-  if (speed > 0.35) {
-    c.fillStyle = `rgba(255,255,255,${(speed - 0.35) * 0.75})`
+  if (speed > 0.05) {
+    c.fillStyle = `rgba(255,255,255,${speed * 0.6})`
     for (let i = 0; i < 16; i++) { const y = h * 0.3 + rnd(i) * h * 0.46, l = 90 + rnd(i + 5) * 260, x = w - ((dist * (1.6 + rnd(i + 1)) + rnd(i + 9) * w * 2) % (w + l + 200)); c.fillRect(x, y, l, 2 + (i % 3)) }
   }
   return ground

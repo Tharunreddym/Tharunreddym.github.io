@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/head.webp" type="image/webp">
 <link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#jobs">Skip the animation</a>
@@ -68,7 +68,7 @@
         <div class="screen" id="screen1"><div class="tab"></div><pre></pre></div>
         <div class="screen" id="screen2"></div>
         <img class="front" src="img/front.webp" width="720" height="610" alt="">
-        <i class="blink"></i><i class="hands"></i><i class="lamp"></i>
+        <canvas class="blink" width="440" height="180"></canvas><canvas class="hands" width="300" height="180"></canvas><i class="lamp"></i>
       </div>
     </div>
   </div>
@@ -123,7 +123,7 @@
       <li><b>RevolutionUC</b><strong>Best Accuracy Award</strong><span>For a fraud detection project built on a language model.</span></li>
       <li><b>2026</b><strong>Master of Engineering</strong><span>Algorithms, operating systems and networks. Also AWS Academy Cloud Foundations.</span></li>
     </ol>
-    <canvas aria-hidden="true"></canvas>
+    <canvas class="runner" aria-hidden="true"></canvas>
   </div>
 </section>
 
@@ -137,6 +137,6 @@
   </div>
 </section>
 </main>
-<script type="module" src="main.js"></script>
+<script type="module" src="main.js?v=3"></script>
 </body>
 </html>
