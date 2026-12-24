@@ -37,7 +37,7 @@ nav a:hover{background:var(--lamp);color:var(--ink)}
 .links{display:flex;gap:22px;flex-wrap:wrap;font-weight:700}
 .links a{padding:4px 0}
 .links a:hover{color:var(--lamp)}
-.panel{position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,6% 100%)}
+.panel{position:relative;align-self:center;height:min(100%,72vw);overflow:hidden;clip-path:polygon(0 0,100% 0,100% 100%,6% 100%)}
 .scene{position:absolute;left:0;top:0;width:1331px;height:1182px;transform-origin:0 0;will-change:transform}
 .scene>*{position:absolute;left:0;top:0;display:block}
 .screen{transform-origin:0 0;background:var(--screen);overflow:hidden;font-family:Code,monospace;color:#dfe5ff}
@@ -94,7 +94,7 @@ dt{font-weight:700;color:var(--lamp)}
   header{padding:12px 14px;justify-content:flex-end}.mark{display:none}
   nav{gap:0}nav a{padding:9px 8px;font-size:14px}
   #top .pin{grid-template-columns:1fr;grid-template-rows:54% 46%}
-  .panel{order:-1;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}
+  .panel{order:-1;height:100%;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}
   .words article{justify-content:flex-start;padding:14px 20px;gap:10px}
   h1{font-size:40px}.words h2{font-size:34px}
   #skills,#contact,#jobs article{grid-template-columns:1fr}

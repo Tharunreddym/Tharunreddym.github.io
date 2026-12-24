@@ -39,10 +39,11 @@ function typeAt(step, part, now) {
 
 function look(step, part) {
   const W = panel.clientWidth, H = panel.clientHeight, phone = innerWidth <= 820
-  const wide = { x: phone ? 730 : 665, y: phone ? 520 : 591, w: phone ? 1180 : 1331 }, close = { x: phone ? 505 : 520, y: phone ? 560 : 525, w: phone ? 1010 : 1040 }
+  const wide = { y: phone ? 520 : 591, w: phone ? 1180 : 1331 }, close = { y: phone ? 560 : 525, w: phone ? 1010 : 1040 }
   const t = step === 0 ? ease(clamp((part - 0.62) / 0.38)) : 1
   const s = Math.max(W / (wide.w + (close.w - wide.w) * t), W / 1331, H / 1182)
-  const x = clamp(W / 2 - (wide.x + (close.x - wide.x) * t) * s, W - 1331 * s, 0), y = clamp(H / 2 - (wide.y + (close.y - wide.y) * t) * s, H - 1182 * s, 0)
+  // Keep the monitor's left edge in view, unless that would push his face out
+  const x = clamp(-Math.max(0, 1010 * s - W), W - 1331 * s, 0), y = clamp(H / 2 - (wide.y + (close.y - wide.y) * t) * s, H - 1182 * s, 0)
   const next = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s.toFixed(4)})`
   if (next !== cam) scene.style.transform = cam = next
 }
